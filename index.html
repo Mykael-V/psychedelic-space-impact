@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psychedelic Space Impact</title>
+    <meta name="description" content="Um remake psicodélico do clássico Space Impact do Nokia Tijolão.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="ui-overlay">
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="label">SCORE:</span>
+                    <span id="score-value">000000</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">LIVES:</span>
+                    <div id="lives-container">
+                        <span class="heart">♥</span>
+                        <span class="heart">♥</span>
+                        <span class="heart">♥</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="start-screen" class="overlay-screen active">
+                <h1 class="glitch" data-text="SPACE IMPACT">SPACE IMPACT</h1>
+                <p class="subtitle">PSYCHEDELIC EDITION</p>
+                <button id="start-btn" class="neon-button">START MISSION</button>
+                <div class="controls-hint">
+                    <p>WASD / SETAS: MOVIMENTO</p>
+                    <p>ESPAÇO: ATIRAR</p>
+                </div>
+            </div>
+
+            <div id="game-over-screen" class="overlay-screen">
+                <h2 class="title">MISSION FAILED</h2>
+                <p class="final-score">FINAL SCORE: <span id="final-score-value">0</span></p>
+                <button id="restart-btn" class="neon-button">RETRY</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
